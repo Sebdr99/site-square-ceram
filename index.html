@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Square Ceram — Carrelage &amp; Céramique à Mainvilliers (28)</title>
+<meta name="description" content="Square Ceram, votre spécialiste carrelage et céramique à Mainvilliers (Eure-et-Loir). Conseil, sélection et pose sur mesure. Devis gratuit sur demande.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1c3d3a"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231d3557%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 font-family=%27system-ui%27 font-weight=%27700%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EA%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1a2422;
+    --ink-soft:#3d4b48;
+    --paper:#faf8f4;
+    --paper-alt:#f1ece2;
+    --line:#dcd4c4;
+    --brand:#1c3d3a;
+    --brand-light:#2f5b56;
+    --accent:#b3652f;
+    --accent-dark:#8f4f22;
+    --white:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  .container{width:100%;max-width:1120px;margin:0 auto;padding:0 24px}
+  section{padding:72px 0}
+
+  /* Skip link */
+  .skip-link{
+    position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;
+    padding:12px 20px;border-radius:0 0 8px 0;z-index:200;font-weight:600;
+  }
+  .skip-link:focus{left:0}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(250,248,244,0.92);
+    backdrop-filter:saturate(140%) blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1120px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:0.02em;color:var(--brand)}
+  .brand .mark{width:34px;height:34px;flex:none}
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{text-decoration:none;font-weight:600;font-size:0.95rem;color:var(--ink-soft)}
+  .nav-links a:hover, .nav-links a:focus-visible{color:var(--brand)}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;
+    padding:11px 20px;border-radius:999px;font-weight:700;font-size:0.92rem;text-decoration:none;
+    white-space:nowrap;
+  }
+  .nav-cta:hover, .nav-cta:focus-visible{background:var(--accent-dark)}
+  @media (max-width:760px){ .nav-links{display:none} }
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(179,101,47,0.18), transparent 55%),
+      linear-gradient(135deg, var(--brand) 0%, var(--brand-light) 55%, #3d6b64 100%);
+    color:#fff;padding:96px 0 88px;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center}
+  @media (max-width:860px){ .hero-grid{grid-template-columns:1fr} }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.3);
+    padding:6px 14px;border-radius:999px;font-size:0.82rem;font-weight:700;letter-spacing:0.04em;
+    text-transform:uppercase;margin-bottom:22px;
+  }
+  h1{font-size:clamp(2.1rem,4.5vw,3.2rem);line-height:1.12;font-weight:800;letter-spacing:-0.01em;margin-bottom:20px}
+  .hero p.lead{font-size:1.15rem;color:rgba(255,255,255,0.92);max-width:52ch;margin-bottom:32px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;
+    font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover, .btn-primary:focus-visible{background:var(--accent-dark)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,0.55)}
+  .btn-ghost:hover, .btn-ghost:focus-visible{background:rgba(255,255,255,0.12);border-color:#fff}
+  .hero-note{margin-top:18px;font-size:0.9rem;color:rgba(255,255,255,0.78)}
+
+  .hero-art{
+    aspect-ratio:1/1;border-radius:24px;position:relative;
+    background:
+      linear-gradient(160deg, rgba(255,255,255,0.14), rgba(255,255,255,0.02)),
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.16) 0 2px, transparent 2px 68px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,0.16) 0 2px, transparent 2px 68px);
+    border:1px solid rgba(255,255,255,0.28);
+    box-shadow:0 30px 60px -20px rgba(0,0,0,0.35);
+  }
+  .hero-art::before{
+    content:"";position:absolute;inset:18%;border-radius:16px;
+    background:linear-gradient(135deg, var(--accent), #d68a4f);
+    opacity:0.9;
+  }
+  .hero-art .sq{position:absolute;width:26%;aspect-ratio:1/1;border-radius:10px;background:rgba(255,255,255,0.9)}
+  .hero-art .sq.a{top:8%;left:8%}
+  .hero-art .sq.b{bottom:10%;right:10%;background:rgba(255,255,255,0.55)}
+  @media (max-width:860px){ .hero-art{max-width:340px;margin:0 auto} }
+
+  /* Section headings */
+  .section-head{max-width:640px;margin:0 auto 48px;text-align:center}
+  .kicker{color:var(--accent-dark);font-weight:700;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px}
+  h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-0.01em;margin-bottom:14px;color:var(--ink)}
+  .section-head p{color:var(--ink-soft);font-size:1.05rem}
+
+  /* Services */
+  .services{background:var(--paper-alt)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  @media (max-width:860px){ .cards{grid-template-columns:1fr} }
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px 28px;
+  }
+  .card .icon{
+    width:52px;height:52px;border-radius:12px;background:var(--brand);
+    display:flex;align-items:center;justify-content:center;margin-bottom:20px;
+  }
+  .card .icon svg{width:26px;height:26px}
+  .card h3{font-size:1.2rem;font-weight:750;margin-bottom:10px;color:var(--ink)}
+  .card p{color:var(--ink-soft);font-size:0.98rem}
+
+  /* Zone */
+  .zone{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  @media (max-width:860px){ .zone{grid-template-columns:1fr} }
+  .zone-map{
+    aspect-ratio:4/3;border-radius:var(--radius);position:relative;overflow:hidden;
+    background:linear-gradient(150deg, #e7e0cf, #d8cfb6);
+    border:1px solid var(--line);
+  }
+  .zone-map svg{position:absolute;inset:0;width:100%;height:100%}
+  .zone-list{list-style:none;display:grid;gap:12px;margin-top:22px}
+  .zone-list li{display:flex;align-items:center;gap:12px;font-weight:600;color:var(--ink-soft)}
+  .zone-list svg{width:18px;height:18px;flex:none;color:var(--accent-dark)}
+
+  /* Why us */
+  .why{background:var(--brand);color:#fff}
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:8px}
+  @media (max-width:860px){ .why-grid{grid-template-columns:1fr} }
+  .why .section-head p{color:rgba(255,255,255,0.85)}
+  .why .section-head h2{color:#fff}
+  .why-item{padding:8px 4px}
+  .why-item .num{font-size:0.85rem;font-weight:800;color:var(--accent);letter-spacing:0.06em;margin-bottom:10px}
+  .why-item h3{font-size:1.15rem;font-weight:750;margin-bottom:8px}
+  .why-item p{color:rgba(255,255,255,0.82);font-size:0.98rem}
+
+  /* Contact */
+  .contact{text-align:center}
+  .contact-box{
+    background:var(--paper-alt);border:1px solid var(--line);border-radius:20px;
+    padding:56px 32px;max-width:760px;margin:0 auto;
+  }
+  .contact-box h2{margin-bottom:12px}
+  .contact-box p{color:var(--ink-soft);max-width:50ch;margin:0 auto 30px}
+  .contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+  .btn-dark{background:var(--brand);color:#fff}
+  .btn-dark:hover, .btn-dark:focus-visible{background:var(--brand-light)}
+  .btn-outline{background:transparent;color:var(--brand);border-color:var(--brand)}
+  .btn-outline:hover, .btn-outline:focus-visible{background:var(--brand);color:#fff}
+
+  /* Footer */
+  footer{padding:36px 0 100px;border-top:1px solid var(--line)}
+  .foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:0.88rem;color:var(--ink-soft)}
+  .foot-grid address{font-style:normal}
+
+  /* Sticky mobile CTA */
+  .sticky-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:150;
+    display:none;
+    background:var(--white);border-top:1px solid var(--line);
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    box-shadow:0 -8px 24px rgba(0,0,0,0.08);
+  }
+  .sticky-cta a{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    background:var(--accent);color:#fff;font-weight:700;font-size:1rem;
+    padding:14px;border-radius:12px;text-decoration:none;
+  }
+  .sticky-cta a:hover, .sticky-cta a:focus-visible{background:var(--accent-dark)}
+  @media (max-width:760px){
+    .sticky-cta{display:block}
+    body{padding-bottom:78px}
+  }
+
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<header class="site">
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="#top" class="brand">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="16" height="16" rx="3" fill="#1c3d3a"/>
+        <rect x="22" y="2" width="16" height="16" rx="3" fill="#b3652f"/>
+        <rect x="2" y="22" width="16" height="16" rx="3" fill="#b3652f"/>
+        <rect x="22" y="22" width="16" height="16" rx="3" fill="#1c3d3a"/>
+      </svg>
+      <span>Square Ceram</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#zone">Zone d'intervention</a></li>
+      <li><a href="#pourquoi">Pourquoi nous</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="mailto:contact@square-ceram.fr">Nous contacter</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Mainvilliers · Eure-et-Loir (28)</span>
+        <h1>Square Ceram, votre spécialiste carrelage &amp; céramique</h1>
+        <p class="lead">Conseil personnalisé, sélection de qualité et accompagnement de A à Z pour vos projets de carrelage, faïence et revêtements céramiques. Un savoir-faire local au service de votre intérieur comme de votre extérieur.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:contact@square-ceram.fr">Devis gratuit sur demande</a>
+          <a class="btn btn-ghost" href="#services">Découvrir nos services</a>
+        </div>
+        <p class="hero-note">Réponse rapide par email · Aucun engagement</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration géométrique évoquant des carreaux de céramique assemblés">
+        <span class="sq a"></span>
+        <span class="sq b"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Nos services</p>
+        <h2>Une expertise complète en céramique</h2>
+        <p>Du choix des matériaux à la mise en œuvre, nous vous accompagnons à chaque étape de votre projet.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="3" width="8" height="8" rx="1"/>
+              <rect x="13" y="3" width="8" height="8" rx="1"/>
+              <rect x="3" y="13" width="8" height="8" rx="1"/>
+              <rect x="13" y="13" width="8" height="8" rx="1"/>
+            </svg>
+          </span>
+          <h3>Vente de carrelage &amp; céramique</h3>
+          <p>Large choix de carrelages sol et mur, faïences, grès cérame et pierre naturelle, pour l'intérieur comme l'extérieur, sélectionnés pour leur qualité et leur durabilité.</p>
+        </article>
+        <article class="card">
+          <span class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true">
+              <path d="M12 2 3 7l9 5 9-5-9-5Z"/>
+              <path d="M3 12l9 5 9-5"/>
+              <path d="M3 17l9 5 9-5"/>
+            </svg>
+          </span>
+          <h3>Conseil &amp; accompagnement projet</h3>
+          <p>Un accompagnement sur mesure pour choisir les matériaux adaptés à votre budget, votre style et l'usage de vos pièces, avec des échantillons à l'appui.</p>
+        </article>
+        <article class="card">
+          <span class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.1-3.1a4 4 0 0 1-5.7 5.7L4.9 22 2 19.1 12.1 8.9a4 4 0 0 1 5.7-5.7l-3.1 3.1Z"/>
+            </svg>
+          </span>
+          <h3>Solutions pour pros &amp; particuliers</h3>
+          <p>Fourniture de matériaux et conseils techniques pour artisans, agenceurs et particuliers, avec disponibilité rapide sur les références les plus demandées.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="zone">
+    <div class="container zone">
+      <div>
+        <p class="kicker">Zone d'intervention</p>
+        <h2>Basés à Mainvilliers, à votre service dans tout l'Eure-et-Loir</h2>
+        <p>Depuis Mainvilliers, nous accompagnons particuliers et professionnels sur l'ensemble du département (28) et ses environs.</p>
+        <ul class="zone-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mainvilliers et agglomération chartraine</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Chartres et environs</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Ensemble du département Eure-et-Loir (28)</li>
+        </ul>
+      </div>
+      <div class="zone-map" aria-hidden="true">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M40 0H0V40" fill="none" stroke="#c9bd9d" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="400" height="300" fill="url(#grid)"/>
+          <circle cx="200" cy="150" r="10" fill="#b3652f"/>
+          <circle cx="200" cy="150" r="26" fill="none" stroke="#1c3d3a" stroke-width="2" opacity="0.5"/>
+          <circle cx="200" cy="150" r="52" fill="none" stroke="#1c3d3a" stroke-width="2" opacity="0.3"/>
+          <circle cx="200" cy="150" r="80" fill="none" stroke="#1c3d3a" stroke-width="2" opacity="0.15"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="pourquoi">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Pourquoi nous choisir</p>
+        <h2>Un partenaire local, réactif et transparent</h2>
+        <p>Square Ceram met son expertise locale au service de vos projets, avec une approche simple et directe.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <p class="num">01</p>
+          <h3>Devis gratuit</h3>
+          <p>Un devis détaillé et sans engagement établi sur simple demande, adapté précisément à votre projet.</p>
+        </div>
+        <div class="why-item">
+          <p class="num">02</p>
+          <h3>Ancrage local</h3>
+          <p>Implantés à Mainvilliers, nous connaissons les besoins et spécificités du bâti en Eure-et-Loir.</p>
+        </div>
+        <div class="why-item">
+          <p class="num">03</p>
+          <h3>Réactivité</h3>
+          <p>Une équipe disponible qui répond rapidement à vos demandes et vous accompagne jusqu'à la finalisation du projet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2>Un projet de carrelage ou céramique ?</h2>
+        <p>Contactez-nous par email pour recevoir un devis gratuit et sans engagement. Notre équipe vous répond rapidement.</p>
+        <div class="contact-actions">
+          <a class="btn btn-dark" href="mailto:contact@square-ceram.fr">Nous contacter par email</a>
+          <a class="btn btn-outline" href="mailto:contact@square-ceram.fr?subject=Demande%20de%20devis%20gratuit">Demander un devis gratuit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <strong>Square Ceram</strong><br>
+      <address>Mainvilliers, 28300, Eure-et-Loir, France</address>
+    </div>
+    <div>
+      <span class="visually-hidden">Email de contact : </span>
+      <a href="mailto:contact@square-ceram.fr">contact@square-ceram.fr</a>
+    </div>
+    <div>&copy; <span id="year">2026</span> Square Ceram. Tous droits réservés.</div>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="mailto:contact@square-ceram.fr">Nous contacter — Devis gratuit</a>
+</div>
+
+<script defer>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Square Ceram",
+  "description": "Commerce de détail spécialisé en carrelage et céramique, conseil et vente pour particuliers et professionnels.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mainvilliers",
+    "postalCode": "28300",
+    "addressRegion": "Eure-et-Loir",
+    "addressCountry": "FR"
+  },
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "Eure-et-Loir (28)"
+  },
+  "email": "contact@square-ceram.fr"
+}
+</script>
+
+</body>
+</html>
